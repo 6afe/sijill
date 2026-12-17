@@ -1,0 +1,54 @@
+{
+  "name": "sijill",
+  "version": "1.0.0",
+  "description": "Deterministic replay kit for games: seeded RNG streams, compressed input logs, checksum chains, snapshot ring buffer, desync bisection. Engine-agnostic, zero dependencies, ESM+CJS, CLI.",
+  "license": "MIT",
+  "author": "Mohammed Alshehri (6afe)",
+  "homepage": "https://github.com/6afe/sijill#readme",
+  "bugs": {
+    "url": "https://github.com/6afe/sijill/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/6afe/sijill.git"
+  },
+  "keywords": [
+    "deterministic",
+    "replay",
+    "rollback",
+    "desync",
+    "seeded-rng",
+    "game-dev",
+    "lockstep",
+    "checksum"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "sijill": "./bin/sijill.js"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    }
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
